@@ -10,9 +10,10 @@ Copy the built CGI script to CGI directory of [Sim HTTP](https://github.com/vern
 You need to have [RustBee](https://github.com/vernisaz/rust_bee) installed and then
 cloned the following repositories 
 
-[SimpleWeb](https://github.com/vernisaz/simweb) 
-[Markdown]( https://github.com/wooorm/markdown-rs)
-[Scripts](https://github.com/vernisaz/simscript)
+- [SimpleWeb](https://github.com/vernisaz/simweb) 
+- [Markdown]( https://github.com/wooorm/markdown-rs)
+- [Scripts](https://github.com/vernisaz/simscript)
+
 The rest is a quite simple:
 - build *simweb* running `rb` in its repository
 - build *markdown* running `rb` in its repository (dependency crates build can be required)

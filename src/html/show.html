@@ -6,14 +6,21 @@
         name="description"
         content="Show source v${version} &copy; 2026 D Rogatkin" />
     <title>View of ${path}</title>
-    <link rel="icon" type="image/x-icon" href="/cgires/resource/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
     <style>
+    body {
+        max-width: 800px;
+        margin: 0 auto;
+    }
     @media (prefers-color-scheme: dark) {
       body {
         color: #eee;
         background: #121212;
       }
-    }
+      a:link, a:visited {
+            color: #66ccff; /* unvisited */
+      }
+   }
    </style>
    <!-- add additional CSS styles for better viewing experience accordingly your tastes -->
   </head>
