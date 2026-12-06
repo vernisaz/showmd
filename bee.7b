@@ -9,6 +9,10 @@ doc_dir=..${~/~}docs
 
 set_env(VERSION, 1.01)
 
+target extra dep {
+	dependency {anynewer(src${~/~}html${~/~}*.html,${executable})}
+	#display(src${~/~}html${~/~}*.html  ${executable})
+}
 #
 display(URL to hit - ${YELLOW}http://localhost:3000/rustcgi/showmd?src=<md file locatiion>${NO_COLOR})
 include(common);

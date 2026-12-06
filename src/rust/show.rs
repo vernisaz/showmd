@@ -20,7 +20,7 @@ impl WebPage for Md {
         let content = if let Some(ext) = path.extension()
             && ext.eq_ignore_ascii_case("md")
         {
-            fs::read_to_string(&src).unwrap_or_default()
+            fs::read_to_string(&src).unwrap_or("# a problem in reading the markdown".to_string())
         } else {
             "# prohibited".to_string()
         };
