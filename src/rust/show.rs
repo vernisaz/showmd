@@ -1,4 +1,4 @@
-use simweb::{WebData, WebPage};
+use simweb::{WebData, WebPage, html_encode};
 use std::{collections::HashMap, error::Error, fs, path::PathBuf};
 use markdown::to_html_with_options;
 
@@ -24,7 +24,7 @@ impl WebPage for Md {
         } else {
             "# prohibited".to_string()
         };
-        page_map.insert("path", src);
+        page_map.insert("path", html_encode(&src).to_string());
         
         page_map.insert("content", to_html_with_options(&content, &markdown::Options::gfm())?);
         
